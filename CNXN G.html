@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ministerios del Rey - Grupos Conexión</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --carmesi: #990000; /* Rojo Carmesí Iglesia */
+            --oscuro: #2d2d2d;
+            --blanco: #ffffff;
+            --gris-claro: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--gris-claro);
+            color: var(--oscuro);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--carmesi);
+            color: var(--blanco);
+            text-align: center;
+            padding: 60px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--blanco);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--carmesi);
+            border-bottom: 2px solid var(--carmesi);
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+
+        .info-box {
+            background-color: #fff5f5;
+            border-left: 4px solid var(--carmesi);
+            padding: 15px;
+            margin: 20px 0;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: var(--carmesi);
+        }
+
+        .versiculo {
+            font-style: italic;
+            background: #2d2d2d;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-size: 0.95rem;
+        }
+
+        .horarios-lista {
+            list-style: none;
+            padding: 0;
+        }
+
+        .horarios-lista li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ministerios del Rey</h1>
+        <p>GRUPOS CONEXIÓN</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="card">
+            <h2>¿Qué es un grupo conexión?</h2>
+            <p>Es una reunión donde tenemos tiempo de <strong>alabar a Dios, lectura de biblia y convivencia</strong> entre jóvenes de 18 a 24 años.</p>
+            
+            <div class="info-box">
+                <p>📍 <span class="highlight">UBICACIÓN:</span><br>Ceiba 1107, Los Ébanos 10° Sector</p>
+                <p>⏰ <span class="highlight">HORARIO:</span><br>Todos los viernes a las 8:00 PM</p>
+            </div>
+
+            <p>Mi grupo es uno de los 7 que tenemos abiertos. Si deseas unirte a conocer más de Dios y hacer amistades, ¡esta es tu mejor opción!</p>
+
+            <div class="versiculo">
+                "Un mandamiento nuevo os doy: que os améis los unos a los otros; que como yo os he amado, así también os améis los unos a los otros. En esto conocerán todos que sois mis discípulos, si os tenéis amor los unos a los otros."
+                <br><br>
+                <strong>— Juan 13:34-35</strong>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>¿De qué iglesia somos?</h2>
+            <p>Somos parte de la <strong>Iglesia Ministerios del Rey</strong>, una comunidad cristiana que sigue fielmente las enseñanzas apostólicas y bíblicas.</p>
+            
+            <p>📍 <strong>Dirección:</strong> Sabinos 900, Apodaca, NL (Detrás de Soriana).</p>
+
+            <h3>Nuestros Horarios</h3>
+            <ul class="horarios-lista">
+                <li><strong>Miércoles:</strong> 7:30 PM</li>
+                <li><strong>Sábado (Jóvenes):</strong> 5:00 PM</li>
+                <li><strong>Domingo:</strong> 8:00 AM, 10:30 AM y 1:00 PM</li>
+            </ul>
+
+            <div style="margin-top: 30px; text-align: center;">
+                <p style="font-size: 1.1rem; color: var(--carmesi);">¡Te esperamos con los brazos abiertos!</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2024 Ministerios del Rey - Grupos Conexión
+    </footer>
+
+</body>
+</html>
